@@ -117,6 +117,7 @@ The *falsehood* articles listed below will have a comprehensive list of those fa
 - [Critical and Significant Dates](https://web.archive.org/web/20150908004245/http://www.merlyn.demon.co.uk/critdate.htm) - From Y2K to the overflow of 32-bit seconds from Unix epoch, a list of special date to watch for depending on the system.
 - [TrueTime is not easily replicated](https://news.ycombinator.com/item?id=18039910) - Google staffs the clock service behind Spanner with sixteen senior SREs, who “had take measures up to and including calling the USAF and telling them their satellites are fucked up”.
 - “I'm going to a commune in Vermont and will deal with no unit of time shorter than a season.” - Is the note left on his terminal by a quitting engineer in the 70s, after too much effort toiling away on sub-second timing concerns. Source: [The Soul of a New Machine](https://openlibrary.org/isbn/0316491705).
+- “A time without a timezone is like a quantity without a unit, or an amount without a currency.” — me
 
 ## Education
 

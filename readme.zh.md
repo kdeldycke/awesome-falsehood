@@ -118,6 +118,7 @@
 - [至关重要的日期](https://web.archive.org/web/20150908004245/http://www.merlyn.demon.co.uk/critdate.htm) - 从 Y2K 到 Unix 纪元的 32 位秒溢出，列出了一些特殊日期，需根据系统进行关注.
 - [TrueTime 并不容易复制](https://news.ycombinator.com/item?id=18039910) - 谷歌为 Spanner 背后的时钟服务配备了十六名资深 SRE，他们“采取过的措施甚至包括致电美国空军，告诉对方他们的卫星出了问题”.
 - “我要去佛蒙特的一个公社，期间不打算处理比一个季节更短的时间单位” - 这是一个在 70 年代辞职的工程师留下的留言，他在处理亚秒级计时问题上付出了过多的努力. 出处: [The Soul of a New Machine](https://openlibrary.org/isbn/0316491705).
+- “没有时区的时间，就像没有单位的数量，或者没有币种的金额.” — 我
 
 ## 教育
 
