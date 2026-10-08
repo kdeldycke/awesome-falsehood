@@ -92,6 +92,7 @@
 
 - [比特币谬误](https://github.com/theborakompanioni/spring-boot-bitcoin-starter/blob/master/docs/FALSEHOODS.md) - 关于比特币的错误观点列表.
 - [以太坊谬误](https://gist.github.com/spalladino/a349f0ca53dbb5fc3914243aaf7ea8c6) - 合约编程的误解和常见陷阱.
+- [用户想通过 Decentral Bank 兑换 5 美元的稳定币，结果得到了 "10 万亿美元"](https://www.web3isgoinggreat.com/single/user-trying-to-swap-5-in-stablecoins-via-decentral-bank-ends-up-with-10-trillion) - Web3 开发者对小数点的错误认识：一次小数点错位的退款，两次都退回了 5 万亿美元，而不是 5 美元.
 
 ## 日期和时间
 

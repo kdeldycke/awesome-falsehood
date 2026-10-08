@@ -91,6 +91,7 @@ The *falsehood* articles listed below will have a comprehensive list of those fa
 
 - [Falsehoods about Bitcoin](https://github.com/theborakompanioni/spring-boot-bitcoin-starter/blob/master/docs/FALSEHOODS.md) - A list of mistaken perspectives on Bitcoin.
 - [Falsehoods about Ethereum](https://gist.github.com/spalladino/a349f0ca53dbb5fc3914243aaf7ea8c6) - Misconceptions and common pitfalls in contract programming.
+- [User trying to swap $5 in stablecoins via Decentral Bank ends up with "$10 trillion"](https://www.web3isgoinggreat.com/single/user-trying-to-swap-5-in-stablecoins-via-decentral-bank-ends-up-with-10-trillion) - Falsehoods Web3 developers believe about decimals: a refund with a misplaced decimal point returned $5 trillion instead of $5, twice.
 
 ## Dates and Time
 
