@@ -71,6 +71,5 @@ body:
             I have checked there is no other
             [Issues](https://github.com/kdeldycke/awesome-falsehood/issues) or [Pull
             Requests](https://github.com/kdeldycke/awesome-falsehood/pulls) covering the same topic
-            to open
     validations:
       required: true
