@@ -6,13 +6,13 @@ Your contributions are always welcome! Here are some guidelines.
 
 This repository has reached an equilibrium state. We are past its accumulation phase, and in the middle of the curation process. Meaning we're more into refining its concepts, smooth the progression and carefully evaluating the addition of new content.
 
-## Pull-requests and issues
+## Suggest a link
 
-- Search past and current issues and pull-requests for previous suggestions before making a new one. Yours may be a duplicate or a work in progress.
+Only collaborators can open a pull request. Suggest a new link through the [new link form](https://github.com/kdeldycke/awesome-falsehood/issues/new?template=new-link.yaml) instead, and a maintainer adds it to the list.
 
-- Only one list item per commit.
+- Search past and current issues and pull requests for previous suggestions before making a new one. Yours may be a duplicate or a work in progress.
 
-- Only one commit per pull-request. Always squash commits after applying changes.
+- Suggest one link per issue.
 
 - Check your spelling and grammar.
 
@@ -26,13 +26,11 @@ This repository has reached an equilibrium state. We are past its accumulation p
 
   These are defaults, not absolutes. Maintainers may make exceptions depending on the nature of the content. Static resources (reading lists, essays, falsehood articles, data sets, structured reference data, identifier registries) don't need regular commits to remain valuable. Archived repositories with high community adoption can still serve as references. Repositories containing concrete domain logic with no equivalent elsewhere in OSS (rule implementations with thresholds, decision matrices, canonical mappings) qualify as static reference material even when archived. Dormant projects that remain the only OSS reference in a niche may be kept with an explicit dormancy disclosure in the description. Active software projects, on the other hand, are held to stricter expectations on all three criteria.
 
-- Keep the translated content up-to-date with your proposal. Propagate changes to all `readme.*.md` files. Rely on automatic translation tools. Bilingual contributors will refine the result later.
-
 ## Linting
 
-Your pull-request should pass the [official Awesome List's linter](https://github.com/sindresorhus/awesome-lint).
+The list must pass the [official Awesome List's linter](https://github.com/sindresorhus/awesome-lint).
 
-No extra work is required here as it is [already integrated by the way of GitHub actions](https://github.com/kdeldycke/awesome-falsehood/tree/main/.github/workflows).
+It runs in the repository's [GitHub Actions workflows](https://github.com/kdeldycke/awesome-falsehood/tree/main/.github/workflows).
 
 You can still anticipate issues by running the linter locally with:
 
@@ -71,7 +69,15 @@ If one of these rule conflict with the linter, the linter's rule should takes pr
 
 - Use HTTPs protocol, if available.
 
-- Must be reachable by CI/CD jobs. If the domain return `40x` errors for rate-limiting or content protection, replace it with a stable link:
+- Point to the permanent address of a resource. Content, code, products and services on a temporary, development or preproduction URL are not accepted:
+
+  - the default domain of a hosting platform, like `pages.dev`, `vercel.app` or `netlify.app`
+  - a `staging` or `preview` hostname
+  - a tunnel address or a playground link
+
+  Use your own domain, or the source repository. GitHub Pages, GitLab Pages and Read the Docs are fine for documentation and articles, not for a commercial product.
+
+- Must be reachable by readers. When a page answers `40x` errors to a browser too, for rate-limiting or content protection, replace it with a stable link:
 
   - [`sci-hub.st`](https://sci-hub.st) for research papers
   - [`archive.ph`](https://archive.ph) for news articles
@@ -83,7 +89,7 @@ If one of these rule conflict with the linter, the linter's rule should takes pr
 
 - When a GitHub repository has been transferred to a new owner, update the URL to the new canonical location instead of relying on the redirect (the old `OWNER/REPO` namespace can be reclaimed by anyone, which would leave the link pointing at unrelated content).
 
-- When a vendor blog disappears (acquisition, rebrand, decommissioned subdomain), wrap the original URL with `https://web.archive.org/web/<YYYYMMDDhhmmss>/` rather than a fuzzy year prefix: a specific timestamp is more durable than letting Wayback pick the closest snapshot at request time.
+- When a vendor blog disappears (acquisition, rebrand, decommissioned subdomain), wrap the original URL with `https://web.archive.org/web/<YYYYMMDDhhmmss>/` rather than a fuzzy year prefix: a specific timestamp is more durable than letting Wayback pick the closest snapshot at request time. Open the capture before you link it: the newest one can show a later version of the page, without the content the entry cites.
 
 ### Item title
 
@@ -116,7 +122,7 @@ If one of these rule conflict with the linter, the linter's rule should takes pr
 
   - You can skip some items from the original list and renumber it.
 
-  - You shouldn't have to re-order it though.
+  - Keep the original order of the items.
 
 - An additional link in the description is allowed. This must be limited to some rare cases. Like pointing to a bigger concept, an acronym definition, or reference material (book, biography, …).
 
@@ -146,7 +152,7 @@ Common edge cases (the yardstick: feature gating is what triggers 💸, not the 
 
 ## Editorial line
 
-The general editorial line for each list is [hinted in their introduction](https://github.com/kdeldycke/awesome-template#readme).
+The general editorial line for each list is [hinted in their introduction](https://github.com/kdeldycke/awesome-falsehood#readme).
 
 There's also some specific rules depending on the list:
 
@@ -217,7 +223,7 @@ I have no issue replacing the original URL with an alternative archived/cached l
 
 Broken URLs are frustrating. We will fix them one by one. Some have been moved to a new domain. Some have completely disappear, so we'll replace them with an [archived link](#url).
 
-If you find a broken one, please propose a PR to fix it. Or just report it as an issue and I'll do the work.
+If you find a broken one, report it as an issue and I'll fix it.
 
 ### How are you going to archive articles that went offline?
 
@@ -255,7 +261,7 @@ See also [Why my open-source project was removed?](#why-my-open-source-project-w
 
 A permissive license on the GitHub repo is not enough. We also evaluate whether the project is genuinely usable in production without paying. The pattern we filter out is *open-core-heavy*: a project that ships an OSS shell while gating essential features behind a paid Enterprise tier or a hosted Cloud add-on.
 
-What counts as an *essential feature* depends on the domain of the list. For an authentication or access-management project, MFA, SSO protocols (SAML, OIDC, LDAP federation), multi-tenancy, fine-grained permissions, SCIM/directory sync, audit logs, and admin UI are essential. For a data tooling project, the equivalent core capabilities are essential. The maintainer for each list will spell out the domain-specific list in its FAQ or in PR review comments.
+What counts as an *essential feature* depends on the domain of the list. For an authentication or access-management project, MFA, SSO protocols (SAML, OIDC, LDAP federation), multi-tenancy, fine-grained permissions, SCIM/directory sync, audit logs, and admin UI are essential. For a data tooling project, the equivalent core capabilities are essential. The maintainer for each list will spell out the domain-specific list in its FAQ or in review comments.
 
 When any of these is absent from the OSS distribution, sold as a per-feature add-on, kept in a separate proprietary directory (like a non-OSS-licensed `ee/` folder), or priced per-MAU, the project will not be listed alongside true-OSS alternatives in an overcrowded section.
 
@@ -279,7 +285,7 @@ Category-wide obsolescence is also grounds for wholesale removal, even when indi
 
 ### Why my link was rejected?
 
-If your link was rejected, it must have been motivated and explained to the contributor as a comment to your PR.
+If your link was rejected, it must have been motivated and explained to you as a comment on your suggestion.
 
 Some reasons for rejection, which often overlaps, includes:
 

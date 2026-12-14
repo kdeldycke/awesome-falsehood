@@ -1,1 +1,4 @@
+# Blank issues stay on: they catch any report no form fits. A link suggested in
+# a blank issue rather than through the new-link form also marks a low-effort
+# report, like those of automated agents that skip reading the project.
 blank_issues_enabled: true

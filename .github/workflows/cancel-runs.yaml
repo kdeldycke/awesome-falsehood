@@ -5,7 +5,12 @@ name: ✂️ Cancel runs
     types:
       - closed
 
+permissions: {}
+
 jobs:
 
   cancel-runs:
-    uses: kdeldycke/repomatic/.github/workflows/cancel-runs.yaml@35cc8a45d65954faebaf8b4bb9960b525d446554 # v7.16.2
+    uses: kdeldycke/repomatic/.github/workflows/cancel-runs.yaml@fbb99a04648e6137634a56d25711d15741248acc # v8.6.0
+    permissions:
+      actions: write
+      contents: read
