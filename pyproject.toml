@@ -41,6 +41,12 @@ exclude = [
   # claude.ai sits behind a Cloudflare challenge that answers 403 to some
   # crawlers. The stock header of an agent instructions file links it.
   "^https://claude\\.ai/.*$",
+  # boingboing.net answers crawlers with a Cloudflare challenge and a 403, but
+  # a browser gets the article.
+  "^https://boingboing\\.net/.*$",
+  # Requests from CI runners to LiveJournal time out, but a browser gets the
+  # page.
+  "^https://[^/]+\\.livejournal\\.com/.*$",
 ]
 
 [tool.gitleaks.extend]
